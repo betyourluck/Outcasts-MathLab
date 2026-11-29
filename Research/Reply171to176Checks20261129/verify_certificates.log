@@ -1,0 +1,13 @@
+certificates: 18679 (duplicates 0)
+   stage M: modulus 7207200, 10796 classes, by equation [('14a', 9360), ('14b', 650), ('14c', 136), ('15a', 650)]
+   stage 19M: modulus 136936800, 62 classes, by equation [('14a', 24), ('14b', 6), ('14c', 12), ('15a', 4), ('15b', 16)]
+   stage 17*19M: modulus 2327925600, 114 classes, by equation [('14a', 55), ('14c', 17), ('15a', 24), ('15b', 10), ('15c', 8)]
+   stage 23*17*19M: modulus 53542288800, 848 classes, by equation [('14a', 532), ('14b', 64), ('14c', 119), ('15a', 25), ('15b', 76), ('15c', 25), ('15d', 7)]
+   stage 29*17*19M: modulus 67509842400, 884 classes, by equation [('14a', 386), ('14b', 150), ('14c', 104), ('15a', 153), ('15b', 35), ('15c', 45), ('15d', 11)]
+   stage 71*17*19M: modulus 165282717600, 2549 classes, by equation [('14a', 983), ('14b', 269), ('14c', 591), ('15a', 103), ('15b', 312), ('15c', 74), ('15d', 217)]
+   stage 29*23*17*19M: modulus 1552726375200, 3426 classes, by equation [('14a', 1411), ('14b', 638), ('14c', 429), ('15a', 601), ('15b', 187), ('15c', 146), ('15d', 14)]
+classes that are not units = 1 (mod 4): 0
+certificates whose congruences do not hold on the whole class: 0
+certificates failing the exact fractions on 3 primes and 3 further members of the class: 0
+classes left, by stage: {'M': 4, '19M': 10, '17*19M': 46, '23*17*19M': 164, '29*17*19M': 404, '71*17*19M': 671, '29*23*17*19M': 1166}; of these carrying a certificate: 0
+ALL CHECKS PASSED   (3 s)

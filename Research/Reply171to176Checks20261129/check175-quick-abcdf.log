@@ -1,0 +1,30 @@
+=== A. p = 507,455,701,201
+OK   (p mod M, mod 19, mod 17) = (3956401, 1, 13); p prime; Y = 12,686,392,531 prime; only Y a non-residue among the prime factors of 10Y
+OK   root 32,929 lower sources and child Y 2 lower sources all fail
+OK   cube root 7976, 499 non-residue vertices in the window, 241 of them one edge from the root 13
+OK   budget ceil(log2 p) = 39; the successes with product <= 39 over all divisors are exactly (83, 7), (373, 5/7), (863, 4), (6599, 5), all Type I
+OK   the same four by the lemma (s t | X, c | p s + t or c | s + t)
+OK   none of the four is one edge from the root
+OK   smallest product at the vertices one edge from the root: 77, at b = 5711 with d = 11X/7
+OK   13 -17-> 31 -53-> 83: 31 | (p + 39*17^2)/4, 83 | (p + 31*53^2)/4, both multipliers allowed; X = 126,863,925,321, d = 7X, 83 | 4d+1, three fractions
+    distances (edges from the root inside the window) of the four: [(83, 2), (373, 2), (863, 2), (6599, 2)];  vertices with any multiplier-1 success: 40, of these one edge from the root: 16
+   10 s
+=== B. the lemma on s/t
+OK   for every divisor d of X^2: s t | X, Type I iff c | p s + t, Type II iff c | s + t (57096 divisors, 5 primes, 60 vertices each)
+OK   X s/t (lowest terms) is a divisor of X^2 iff s t | X (X < 4000, s, t <= 12; 363818 cases)
+=== C. the criterion for d = 5X/4
+OK   inverses: -1/h mod 80 for h = 1, 3, 13, 39 is 79, 53, 43, 41
+OK   46 classes, 60 integers each: some denominator admits the Type I divisor d = 5X/4  iff  J = (5p+4)/39 has a divisor = 41, 43, 53, 79 (mod 80) (2760 integers, 749 with)
+=== D. two further examples
+OK   p=185,531,698,801: prime, in the 46 classes, Y prime; root 19,911 and child 2 lower sources all fail
+OK   no window vertex succeeds at multiplier 1 with d = mX or X/m, 1 <= m <= 31 (376 vertices)
+OK   J = 3*53*149598209; 53 a non-residue in the window, 13 -35-> 53; X = 46,382,924,740, d = 5X/4 = 57,978,655,925, 4d+1 = 159*1,458,582,539; three fractions
+OK   p=205,710,897,841: prime, in the 46 classes, Y prime; root 20,966 and child 2 lower sources all fail
+OK   (p+1)/2 = 102,855,448,921 prime = 1 (mod 4); J = 26,373,192,031 prime = 31 (mod 80); 3J = 100W - 7
+OK   13 -15-> 109 (window, non-residue); c = 327, d = 2X is a Type I witness with the three fractions
+   22 s
+=== F. the table of the 46 classes and the quoted constants
+OK   the 46 classes of >>175 (p mod M, p mod 19, p mod 17) are the 46 classes left here
+OK   quoted rows (A, B, C): max A = 1.629, max 8B + C = 37.8
+
+20 OK / 0 DIFF   (22 s)

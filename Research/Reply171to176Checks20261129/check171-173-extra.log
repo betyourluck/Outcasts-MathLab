@@ -1,0 +1,21 @@
+--- A. the fixed-divisor cover of >>171 for other b
+   b, F_b, covered / non-residue classes, (-39/b):
+   19: F=1 2/9 (-1); 23: F=24 11/11 (-1); 31: F=10 15/15 (-1); 43: F=1 2/21 (+1); 47: F=6 12/23 (+1); 59: F=3 6/29 (+1); 67: F=1 2/33 (-1); 71: F=60 35/35 (+1); 79: F=2 6/39 (+1); 83: F=3 6/41 (+1); 103: F=4 9/51 (+1); 107: F=3 5/53 (-1); 127: F=2 6/63 (+1); 131: F=15 17/65 (-1); 139: F=1 2/69 (+1); 151: F=40 38/75 (-1); 163: F=1 2/81 (-1); 167: F=156 31/83 (+1); 179: F=3 6/89 (-1); 191: F=30 51/95 (-1); 199: F=4 9/99 (+1); 211: F=5 6/105 (+1); 223: F=2 6/111 (-1); 227: F=3 6/113 (+1); 239: F=6 18/119 (+1); 251: F=15 17/125 (-1); 263: F=12 28/131 (-1); 271: F=130 27/135 (-1); 283: F=1 2/141 (+1); 307: F=1 2/153 (-1); 311: F=120 106/155 (-1); 331: F=5 6/165 (-1); 347: F=3 6/173 (-1); 359: F=12 28/179 (+1); 367: F=2 6/183 (+1); 379: F=1 2/189 (-1); 383: F=6 18/191 (+1)
+   fully covered b < 400: [23, 31, 71]
+--- B. the 271 primes of the failing pairs
+   primes 271; 23 a non-residue: 118; 31 a non-residue (p >= 31^3): 124; 19 and 71 non-residues (p >= 71^3): 61; at least one of the three: 200; none: 71
+   a window vertex b = 3 (mod 4) with a factor pair (eight k), one edge from 13 / from 19: [('+19', 1), ('13', 160), ('13+19', 110)]
+   primes with none one edge from 13: [(8083713289, True, [71, 79, 1367], [71, 79, 239, 1367])]
+   primes meeting the hypotheses of the last branch of >>171 (p = 8 mod 19, 23, 31, 71 residues, X_19 prime): []
+   4 s
+--- C. the examples of >>173 (and >>172) inside the graph
+   p=12794334001: root 13, window vertices (<= 3000) 182, with a successful multiplier-1 source 33; nearest (vertex, type, edges from the root): [(37, 'I', 1), (97, 'II', 1), (107, 'I', 1), (113, 'II', 1)]
+   p=945697201: root 13, window vertices (<= 3000) 74, with a successful multiplier-1 source 19; nearest (vertex, type, edges from the root): [(23, 'I', 1), (101, 'I', 1), (151, 'I', 1), (191, 'I', 1)]
+   p=2274190013929: root 13, window vertices (<= 3000) 192, with a successful multiplier-1 source 39; nearest (vertex, type, edges from the root): [(17, 'I', 1), (29, 'I', 1), (37, 'I', 1), (101, 'II', 1)]
+   p=167235119209: root 13, window vertices (<= 3000) 200, with a successful multiplier-1 source 30; nearest (vertex, type, edges from the root): [(29, 'I', 1), (101, 'I', 1), (109, 'II', 1), (223, 'I', 1)]
+   p=38879336329: root 13, window vertices (<= 3000) 209, with a successful multiplier-1 source 25; nearest (vertex, type, edges from the root): [(97, 'I', 1), (109, 'I', 1), (271, 'I', 1), (487, 'II', 1)]
+   p=118801: root 13, window vertices 6, successful multiplier-1 sources: []
+   4 s
+--- D. primes with no single-prime witness
+   hard primes below 200000: 511; with no prime r | X giving e = r or d = r at any first denominator: 5 [(2521, 11), (94441, 11), (112921, 11), (118801, 13), (174241, 13)]
+4 s

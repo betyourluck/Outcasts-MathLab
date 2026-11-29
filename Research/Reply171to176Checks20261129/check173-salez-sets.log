@@ -1,0 +1,20 @@
+S_5: computed (residues prime to m) [2, 3]; printed [2, 3]; equal True; identities failing on a prime 0
+S_7: computed (residues prime to m) [3, 5, 6]; printed [3, 5, 6]; equal True; identities failing on a prime 0
+S_11: computed (residues prime to m) [7, 8, 10]; printed [7, 8, 10]; equal True; identities failing on a prime 0
+S_13: computed (residues prime to m) [5, 6, 8, 11]; printed [5, 6, 8, 11]; equal True; identities failing on a prime 0
+S_17: computed (residues prime to m) [10, 11, 12, 14]; printed [10, 11, 12, 14]; equal True; identities failing on a prime 0
+S_19: computed (residues prime to m) [8, 12, 14, 15, 18]; printed [8, 12, 14, 15, 18]; equal True; identities failing on a prime 0
+S_23: computed (residues prime to m) [7, 10, 11, 15, 17, 19, 20, 21, 22]; printed [7, 10, 11, 15, 17, 19, 20, 21, 22]; equal True; identities failing on a prime 0
+S_29: computed (residues prime to m) [14, 18, 19, 21, 26, 27]; printed [14, 18, 19, 21, 26, 27]; equal True; identities failing on a prime 0
+S_31: computed (residues prime to m) [15, 22, 23, 24, 27, 29, 30]; printed [15, 22, 23, 24, 27, 29, 30]; equal True; identities failing on a prime 0
+S_37: computed (residues prime to m) [5, 15, 18, 22, 23, 29, 32, 35]; printed [5, 15, 18, 22, 23, 29, 32, 35]; equal True; identities failing on a prime 0
+S_15: computed (residues prime to m) [7, 13]; printed [7, 13]; equal True; identities failing on a prime 0
+S*_55: computed [24, 39]; printed [24, 39]; equal True
+S*_65: computed [54, 59]; printed [54, 59]; equal True
+S*_77: computed [46, 72]; printed [46, 72]; equal True
+S*_85: computed [54, 74]; printed [54, 74]; equal True
+S*_95: computed [29, 59, 79, 89]; printed [29, 59, 79, 89]; equal True
+S*_99: computed [61, 79, 94]; printed [61, 79, 94]; equal True
+S*_117: computed [85, 106]; printed [85, 106]; equal True
+S*_119: computed [23, 39, 57, 58, 71, 88, 107, 109]; printed [23, 39, 57, 58, 71, 88, 107, 109]; equal True
+all equal: True

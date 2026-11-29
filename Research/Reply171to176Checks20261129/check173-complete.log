@@ -1,0 +1,8 @@
+all 10,800 root-13 classes: modulus 7207200 (9720 pairs, 128000 triples); classes 10800, solved 10796 [('14a', 9360), ('14b', 650), ('14c', 136), ('15a', 650)], left 4; identities failing the check on a prime: 0   4 s
+   left at modulus M: [1554001, 2995441, 3956401, 5397841]   (the four of >>173: True)
+the lifts of what is left to modulus 19M: modulus 136936800 (29160 pairs, 512000 triples); classes 72, solved 62 [('14a', 24), ('14b', 10), ('14c', 12), ('15b', 16)], left 10; identities failing the check on a prime: 0   18 s
+   left at modulus 19M: [(1554001, 1), (1554001, 17), (2995441, 1), (2995441, 17), (3956401, 1), (3956401, 13), (3956401, 17), (5397841, 1), (5397841, 13), (5397841, 17)]
+   the ten of >>173 all left: True; left but not among the ten: []
+lift by 17: modulus 2327925600 (87480 pairs, 2048000 triples); classes 160, solved 114 [('14a', 55), ('14b', 10), ('14c', 17), ('15a', 14), ('15b', 10), ('15c', 8)], left 46; identities failing the check on a prime: 0   286 s
+   left by residue mod 17: [(1, 8), (4, 10), (8, 10), (9, 4), (13, 10), (16, 4)];  of these in quadratic-residue classes mod 17: 46 of 46
+286 s

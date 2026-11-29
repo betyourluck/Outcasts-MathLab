@@ -1,0 +1,18 @@
+p=118801: root 13; first success at depth 1; vertices seen 308, sources tried 559   0.0 s
+   vertex 191, multiplier 1, Type I witness 29748, lower source, path from the root [13, 191], three fractions True
+   vertex 37, multiplier 3, Type I witness 374375, lower source, path from the root [13, 37], three fractions True
+   vertex 263, multiplier 1, Type I witness 2401124, lower source, path from the root [13, 263], three fractions True
+p=174241: root 13; first success at depth 1; vertices seen 386, sources tried 646   0.0 s
+   vertex 31, multiplier 1, Type I witness 38122, lower source, path from the root [13, 31], three fractions True
+   vertex 107, multiplier 1, Type II witness 27889, lower source, path from the root [13, 107], three fractions True
+   vertex 37, multiplier 3, Type I witness 2952794, lower source, path from the root [13, 37], three fractions True
+   vertex 53, multiplier 1, Type I witness 13952, lower source, path from the root [13, 53], three fractions True
+   vertex 173, multiplier 1, Type II witness 425, lower source, path from the root [13, 173], three fractions True
+   vertex 113, multiplier 1, Type I witness 8729, lower source, path from the root [13, 113], three fractions True
+p=945697201: root 13; first success at depth 1; vertices seen 101662, sources tried 238664   41.1 s
+   vertex 23, multiplier 1, Type I witness 74946505002, lower source, path from the root [13, 23], three fractions True
+   vertex 23, multiplier 3, Type I witness 58633239296, lower source, path from the root [13, 23], three fractions True
+   vertex 23, multiplier 7, Type II witness 6389641400763, lower source, path from the root [13, 23], three fractions True
+   vertex 151, multiplier 1, Type I witness 8261375642734, lower source, path from the root [13, 151], three fractions True
+   vertex 101, multiplier 1, Type I witness 1891395008, lower source, path from the root [13, 101], three fractions True
+   vertex 131, multiplier 3, Type II witness 203260324076051, lower source, path from the root [13, 131], three fractions True

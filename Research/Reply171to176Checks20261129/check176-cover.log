@@ -1,0 +1,26 @@
+0. the engine reproduces the 19 printed sets S_5..S_37, S_15, S*_55..S*_119 (residues prime to m): True   0 s
+M: modulus 7207200, classes 10800, covered 10796 [('14a', 9360), ('14b', 650), ('14c', 136), ('15a', 650)], left 4; certificates failing a check: 0   1 s
+19M: modulus 136936800, classes 72, covered 62 [('14a', 24), ('14b', 6), ('14c', 12), ('15a', 4), ('15b', 16)], left 10; certificates failing a check: 0   1 s
+17*19M: modulus 2327925600, classes 160, covered 114 [('14a', 55), ('14c', 17), ('15a', 24), ('15b', 10), ('15c', 8)], left 46; certificates failing a check: 0   4 s
+   the 46 classes, as (p mod M, p mod 19): residues mod 17
+      (1554001, 1): [1, 4, 8, 9, 13, 16]
+      (1554001, 17): [1, 4, 8, 13, 16]
+      (2995441, 1): [4, 8, 9, 13, 16]
+      (2995441, 17): [4, 8, 13, 16]
+      (3956401, 1): [1, 4, 8, 9, 13]
+      (3956401, 13): [1, 4, 8, 13]
+      (3956401, 17): [1, 4, 8, 13]
+      (5397841, 1): [1, 4, 8, 9, 13]
+      (5397841, 13): [1, 4, 8, 13]
+      (5397841, 17): [1, 4, 8, 13]
+23*17*19M: modulus 53542288800, classes 1012, covered 848 [('14a', 532), ('14b', 64), ('14c', 119), ('15a', 25), ('15b', 76), ('15c', 25), ('15d', 7)], left 164; certificates failing a check: 0   18 s
+   left after 23: 164, of these quadratic residues mod 23: 160
+29*17*19M: modulus 67509842400, classes 1288, covered 884 [('14a', 386), ('14b', 150), ('14c', 104), ('15a', 153), ('15b', 35), ('15c', 45), ('15d', 11)], left 404; certificates failing a check: 0   33 s
+   left after 29: 404, of these quadratic residues mod 29: 358
+71*17*19M: modulus 165282717600, classes 3220, covered 2549 [('14a', 983), ('14b', 269), ('14c', 591), ('15a', 103), ('15b', 312), ('15c', 74), ('15d', 217)], left 671; certificates failing a check: 0   54 s
+71*17*19M with F <= 5000 in (15d): modulus 165282717600, classes 3220, covered 2537 [('14a', 983), ('14b', 269), ('14c', 591), ('15a', 103), ('15b', 312), ('15c', 74), ('15d', 205)], left 683; certificates failing a check: 0   74 s
+   left after 71: 671 without a cap, 683 with the cap; quadratic residues mod 71 among the uncapped: 454
+   the 12 classes covered only without the cap: certificates [('15d', (7, 13, 14839)), ('15d', (34, 26, 7455))]
+29*23*17*19M: modulus 1552726375200, classes 4592, covered 3426 [('14a', 1411), ('14b', 638), ('14c', 429), ('15a', 601), ('15b', 187), ('15c', 146), ('15d', 14)], left 1166; certificates failing a check: 0   167 s
+   23 then 29: 28336 classes in all (4592 lifts of the 164 left after 23), left 1166 = 95.9% covered
+certificates written: 18679; stages: ['M', '19M', '17*19M', '23*17*19M', '29*17*19M', '71*17*19M', '29*23*17*19M']   167 s

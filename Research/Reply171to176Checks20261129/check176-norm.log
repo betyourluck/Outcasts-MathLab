@@ -1,0 +1,15 @@
+split by 23, as here: classes 1012, left 164, certificates failing a check 0   13 s
+split by 23, with the coprimality conditions of >>176: classes 1012, left 164, certificates failing a check 0   24 s
+split by 29, as here: classes 1288, left 404, certificates failing a check 0   40 s
+split by 29, with the coprimality conditions of >>176: classes 1288, left 404, certificates failing a check 0   53 s
+split by 71, as here: classes 3220, left 671, certificates failing a check 0   72 s
+split by 71, with the coprimality conditions of >>176: classes 3220, left 722, certificates failing a check 0   90 s
+split by 71, coprimality conditions and F <= 5000 in (15d): classes 3220, left 730, certificates failing a check 0   108 s
+   classes covered here but left under the coprimality conditions: 51, by equation [('14a', 21), ('15d', 30)]
+      15d (6, 39, 71) (gcd 3): 26 classes, e.g. R = 1172964241, first prime 1172964241, fractions True
+      14a (11, 46, 2) (gcd 2): 21 classes, e.g. R = 10439021041, first prime 671569891441, fractions True
+      15d (34, 26, 7455) (gcd 2): 4 classes, e.g. R = 79684357201, first prime 1071380662801, fractions True
+   left only because of the cap (with the coprimality conditions): 8, certificates [('15d', (7, 13, 14839))]
+23 then 29, as here: classes 4592, left 1166, certificates failing a check 0   182 s
+23 then 29, with the coprimality conditions: classes 4592, left 1166, certificates failing a check 0   250 s
+250 s

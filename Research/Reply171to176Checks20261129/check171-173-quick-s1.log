@@ -1,0 +1,26 @@
+=== 1. >>171
+OK   b = 31, F = 10: 15 non-residue classes, 9 by a factor pair, the rest 6,12,21,26,29,30 all by Type I
+OK   b = 71, F = 60: 35 classes, 26 by a factor pair, the rest 11,17,22,34,41,44,56,65,68 all by Type I
+OK   (-39/31) = (-39/19) = (-19/71) = -1
+OK   hard primes below 3*10^7, p = 9 (mod 32), p = 4 (mod 5): b a non-residue => (b,1) succeeds; F | X_b  (31: 3597 primes, 71: 3645 primes)
+OK   root 13, p >= 71^3: edge 13 -> 31 when 31 is a non-residue (896 primes); edges 13 -> 19 -> 71 when 19 and 71 are (426 primes)
+OK   p = 8 (mod 19), p = 2 (mod 7), p = 1 (mod 4): 7 | X and e = 7X is a Type I witness at c = 19 (20,000 integers)
+OK   cubic residues mod 19
+OK   class p = 41 (416), 1 (3), 4 (5), 8 (19), 2 (7): a factor pair at 19 (k <= 13 squarefree) iff at least two non-cubic prime factors of X with multiplicity (6000 integers, 1934 with a pair; k seen [1, 7, 11])
+OK   p=6904297129 q=10771: branch, p = 8 (mod 19), X_19 = {7: 1, 29: 2, 293201: 1}, pairs at 19 = [(1, 203)], Type I e = 7X at 19
+OK   p=7588151209 q=15139: branch, p = 8 (mod 19), X_19 = {7: 1, 271005401: 1}, pairs at 19 = [], Type I e = 7X at 19
+OK   p=287350033609 q=2971: branch, p = 8 (mod 19), X_19 = {7: 1, 167: 1, 61452103: 1}, pairs at 19 = [(7, 167)], Type I e = 7X at 19
+OK   the first two inputs are in the list of the 273 failing pairs below 2*10^10
+    p=287350033609: root lower sources 24779 (successes 0/0), child 2971 lower sources 2839 (successes 0/0)
+OK   p=287,350,033,609: root and child fail at every lower source; at 31 a pair with k = 1
+OK   p=38,879,336,329 q=163: branch; root 9,115 and child 4,458 lower sources all fail
+OK   23 and 31 residues; X_19 = 9,719,834,087 prime, = 2 (mod 19); (19,1) fails in both types; 19 a non-residue, 3*19 < p
+OK   13 -7-> 19 -9-> 71; 71 a non-residue in the window; X_71 = 15*647,988,940, 15 + 647,988,940 = 71*9,126,605; Type II d = 225 with the three fractions
+OK   p=167,235,119,209 q=13,917,703: branch; root 18,903 and child 32 lower sources all fail
+OK   23, 31, 71 residues; p = 8 (mod 19); X_19 = 41,808,779,807 prime; (19,1) fails
+OK   13 -63-> 311; 311 a non-residue in the window; X_311 = 2*7806*2677990, 311 | 7806 + 2677990; Type II d = 2*7806^2 with the three fractions
+OK   >>168 triples: p = 7681, 42698041, 14147458249 give (comparisons, both edges, disagreements with the three signs)
+    with the quoted constants: 1.629 L + 37.8 at p = 10^18 is 504.1 (p^(1/6) = 1000); L = 286.25
+   16 s
+
+20 OK / 0 DIFF   (16 s)

@@ -1,0 +1,11 @@
+=== E. the control: p = R + jL, 0 <= j < 1600, p and Y prime, W in the failure table of >>173
+OK   number of inputs
+   2 s
+   inputs with a window vertex succeeding at multiplier 1 with product <= ceil(log2 p): 1268 of 1268; without: []
+   smallest product per input: [(1, 543), (2, 514), (3, 106), (4, 30), (5, 29), (6, 21), (7, 4), (8, 5), (9, 3), (10, 1), (12, 4), (14, 1), (15, 4), (17, 1), (18, 1), (19, 1)]
+   number of budget solutions per input: min 1, median 8, max 20
+   nearest budget solution from the root 13 inside the window: at most one edge 1237, two edges 31, more 0
+OK   every input has a window solution and the largest smallest product is 19
+   21 s
+
+2 OK / 0 DIFF   (21 s)

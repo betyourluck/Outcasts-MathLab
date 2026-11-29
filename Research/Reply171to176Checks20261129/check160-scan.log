@@ -1,0 +1,13 @@
+   ... k=100000/457876  pairs so far 382, both-fail 80   46 s
+   ... k=200000/457876  pairs so far 736, both-fail 145   115 s
+   ... k=300000/457876  pairs so far 1104, both-fail 197   195 s
+   ... k=400000/457876  pairs so far 1426, both-fail 240   286 s
+limit 20000000000: primes in the classes 287318, source (13,1) fails 43448
+exceptional pairs (p,q): 1646  (primes: 1635)
+pairs with root and q failing at every lower source: 273  (primes: 271)
+K=1: pairs with S & P_K empty: 0;  min |S & P_K| = 9;  pairs with |S|+|P_K| > |U|: 268;  pairs with T_K empty: 0
+K=13: pairs with S & P_K empty: 0;  min |S & P_K| = 11;  pairs with |S|+|P_K| > |U|: 273;  pairs with T_K empty: 0
+below 10^8: [{'p': 12129769, 'q': 163, 'U': 24, 'S': 12, 'T1': 1, 'P1': 15, 'SP1': 9, 'T13': 3, 'P13': 22, 'SP13': 11}, {'p': 26007529, 'q': 12799, 'U': 26, 'S': 16, 'T1': 2, 'P1': 21, 'SP1': 12, 'T13': 3, 'P13': 24, 'SP13': 15}, {'p': 57981289, 'q': 631, 'U': 36, 'S': 20, 'T1': 3, 'P1': 31, 'SP1': 17, 'T13': 8, 'P13': 36, 'SP13': 20}]
+rows where the counting bound fails for K=1: [{'p': 978250249, 'q': 3907, 'U': 77, 'S': 38, 'T1': 1, 'P1': 37, 'SP1': 20, 'T13': 5, 'P13': 74, 'SP13': 35}, {'p': 2148081769, 'q': 163, 'U': 102, 'S': 42, 'T1': 1, 'P1': 51, 'SP1': 24, 'T13': 3, 'P13': 87, 'SP13': 34}, {'p': 4387817449, 'q': 2159359, 'U': 124, 'S': 60, 'T1': 1, 'P1': 58, 'SP1': 28, 'T13': 4, 'P13': 121, 'SP13': 59}, {'p': 5796846889, 'q': 2852779, 'U': 132, 'S': 62, 'T1': 1, 'P1': 69, 'SP1': 35, 'T13': 8, 'P13': 132, 'SP13': 62}, {'p': 11915485129, 'q': 163, 'U': 163, 'S': 76, 'T1': 1, 'P1': 78, 'SP1': 39, 'T13': 3, 'P13': 143, 'SP13': 68}]
+distribution of |T_1|: [(1, 7), (2, 19), (3, 40), (4, 49), (5, 55), (6, 44), (7, 27), (8, 10), (9, 14), (10, 4), (11, 3), (12, 1)]
+369 s

@@ -1,0 +1,9 @@
+inverses mod M of the four classes: [2024401, 582961, 6829201, 5387761]; mod 13: [2, 2, 2, 2]; covered by (15d) (C,D,F) = (1,13,11): [True, True, True, True]; 11 | p^2 + 52 on them: [True, True, True, True]
+   exact fractions on a prime of each inverse class: [True, True, True, True]
+for p = 7 (mod 13), p = 1 (mod 4): (15d) with C = 1, D = 13 needs F = -p (mod 52), i.e. F = 19 (mod 52)
+(14a) (B,C,D) = (11,46,2): f = 4047 = {3: 1, 19: 1, 71: 1}; residue p = 3079 (mod f)
+   smallest prime of the six classes mod 840 on it: p = 124489, A = 1415, 4/p = 1/31130 + 1/125982868 + 1/16205978020: True
+   in the letters of Elsholtz-Tao (x, y, z) = (abd, acd p, bcd p): (a, b, c, d) = (11, 1415, 46, 2), gcd(c, d) = 2, gcd(a, b) = 1, gcd(b, c) = 1
+(15d) (C,D,F) = (6, 39, 71): 4CD = 936 = {2: 3, 3: 2, 13: 1}, F = {71: 1}, gcd(C,D) = 3, gcd(F,4CD) = 1
+(15d) (C,D,F) = (34, 26, 7455): 4CD = 3536 = {2: 4, 13: 1, 17: 1}, F = {3: 1, 5: 1, 7: 1, 71: 1}, gcd(C,D) = 2, gcd(F,4CD) = 1
+Proposition 1 on (x1, x2, x3) = (1012, 130180, 31130): D = 2, (A, B, C) = (1415, 11, 46); pairwise gcds of A, B, C: (1, 1, 1); gcd(C, D) = 2; 4ABCD = A + B + pC: True
