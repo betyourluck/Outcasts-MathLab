@@ -1,0 +1,21 @@
+ℹ [2895/2896] Built OutcastsMathLab.Research.Branch13Closure (27s)
+info: OutcastsMathLab/Research/Branch13Closure.lean:740:0: 'forced_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:741:0: 'success_bridge' depends on axioms: [propext]
+info: OutcastsMathLab/Research/Branch13Closure.lean:742:0: 'no_closed_through' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:743:0: 'branch13_closed_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:744:0: 'root13_success_of_mod5_one' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:745:0: 'mod5_eq_four_of_root_fail' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:747:0: 'Branch13.vertex23' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:748:0: 'Branch13.vertex31' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:749:0: 'Branch13.vertex71' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:750:0: 'Branch13.route_13_31' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:751:0: 'Branch13.route_13_19' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:752:0: 'Branch13.route_13_23' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Closure.lean:753:0: 'Branch13.route_19_71' depends on axioms: [propext, Quot.sound]
+ℹ [2896/2896] Built OutcastsMathLab.Research.Branch13Reciprocity (19s)
+info: OutcastsMathLab/Research/Branch13Reciprocity.lean:96:0: 'nonres_of_not_isQR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Reciprocity.lean:97:0: 'branch13_closed_set_uncond' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Reciprocity.lean:98:0: 'sq_mod_of_isQR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Reciprocity.lean:99:0: 'branch13_closed_set_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/Branch13Reciprocity.lean:100:0: 'branch13_QleastSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2896 jobs).
