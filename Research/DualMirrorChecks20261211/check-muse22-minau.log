@@ -1,0 +1,53 @@
+hard primes: 93457 | Type II layer (c) empty: 145 | both types empty: 134 | root all-fail among both-empty: 20 | NMAX 3000
+
+== Type II only, Type-II-empty primes (145) : n = 145 | not found up to NMAX: []
+  min au: min 14 median 30 90% 62 max 161
+  au/B  : min 1.04 median 1.28 90% 2.57 max 6.44
+  au-B  : hist(<=10) [(1, 17), (2, 14), (3, 11), (4, 9), (5, 14), (6, 4), (7, 7), (8, 2), (9, 7), (10, 10)] | >10: 50
+    <=2B 121 |    2B..4B 21 |    4B..8B 3 |    8B..16B 0 |    >16B 0 |
+  by thirds of p (median au/B): ['1.30', '1.24', '1.35'] | max au/B by thirds: ['4.73', '5.83', '6.44']
+  largest au/B: [(26373481, 161, 25), (15587401, 140, 24), (3689281, 104, 22), (2210209, 84, 22), (37632961, 92, 26), (429529, 62, 19), (407401, 60, 19), (8849521, 69, 24)]
+
+== both types, both-empty primes (134) : n = 134 | not found up to NMAX: []
+  min au: min 14 median 30 90% 51 max 92
+  au/B  : min 1.04 median 1.22 90% 2.20 max 3.82
+  au-B  : hist(<=10) [(1, 18), (2, 15), (3, 12), (4, 12), (5, 12), (6, 4), (7, 7), (8, 2), (9, 6), (10, 9)] | >10: 37
+    <=2B 118 |    2B..4B 16 |    4B..8B 0 |    8B..16B 0 |    >16B 0 |
+  by thirds of p (median au/B): ['1.24', '1.21', '1.27'] | max au/B by thirds: ['3.82', '2.88', '3.54']
+  largest au/B: [(2210209, 84, 22), (37632961, 92, 26), (429529, 62, 19), (407401, 60, 19), (8849521, 69, 24), (5843041, 66, 23), (35771401, 74, 26), (16223089, 66, 24)]
+  which type gives the minimum (134): II 122 | I strictly smaller 12
+
+== both types, root all-fail and both-empty (20) : n = 20 | not found up to NMAX: []
+  min au: min 14 median 29 90% 66 max 84
+  au/B  : min 1.04 median 1.26 90% 3.26 max 3.82
+  au-B  : hist(<=10) [(1, 2), (2, 2), (3, 4), (4, 1), (5, 1), (6, 1), (9, 2), (10, 1)] | >10: 6
+    <=2B 17 |    2B..4B 3 |    4B..8B 0 |    8B..16B 0 |    >16B 0 |
+  by thirds of p (median au/B): ['1.52', '1.26', '1.12'] | max au/B by thirds: ['3.82', '2.75', '1.76']
+  largest au/B: [(2210209, 84, 22), (429529, 62, 19), (16223089, 66, 24), (25947601, 44, 25), (4269721, 35, 23), (22693969, 38, 25), (32170009, 35, 25), (8510401, 33, 24)]
+
+20 root all-fail primes: (p, B, min au any vertex, type, a, u, q)
+   2521 12 14 II (7, 2, 2, 23)
+   429529 19 62 II (2, 31, 15, 131)
+   662281 20 21 II (7, 3, 22, 359)
+   2210209 22 84 II (3, 28, 1, 6607)
+   3689281 22 26 I (2, 13, 496634, 94597)
+   4269721 23 35 II (1, 35, 125, 31)
+   6285241 23 26 II (26, 1, 1025, 59)
+   6800641 23 29 II (1, 29, 143, 439)
+   8510401 24 33 II (1, 33, 162, 431)
+   10686601 24 29 II (29, 1, 1, 92927)
+   16223089 24 66 II (1, 66, 1, 61751)
+   21653641 25 34 I (1, 34, 1241900, 1061453)
+   21896449 25 28 II (4, 7, 92, 709)
+   22518409 25 28 II (7, 4, 176, 127)
+   22693969 25 38 II (1, 38, 3047, 29)
+   24364201 25 27 II (27, 1, 3, 75431)
+   25947601 25 44 II (44, 1, 521, 283)
+   28945921 25 26 II (2, 13, 5, 18593)
+   32170009 25 35 II (7, 5, 1529, 151)
+   45862441 26 29 I (1, 29, 6128171, 1054309)
+
+root all-fail primes in check-dual-rball.json: 7209
+  any-vertex min au / B for those with a budget witness: median 0.12 90% 0.38 max 1.00
+
+root all-fail with first-depth min au > B: 1403 | of these, some vertex-shaped witness within budget (any vertex, both types): 1383 | none: 20

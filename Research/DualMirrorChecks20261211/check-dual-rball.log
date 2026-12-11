@@ -1,0 +1,15 @@
+root all-fail primes 7209 seconds 989
+depth of first success: [(1, 7208), (2, 1)] | depth>=2: [42698041]
+first depth has Type II success: 7207 | Type I success: 7205 | only Type I: 2 [2521, 9919849] | only Type II: 4
+type of min au: II 7184 | I 25
+min au <= B: 5806 | > B: 1403 | of the > B, layer (c) empty in the budget scan: 20 | layer (c) empty but <= B here (must be 0): 0
+Type II min au <= B: 5806 | Type I min au <= B: 7 | Type I <= B and Type II > B: 0
+min au overall: hist [(1, 738), (2, 1049), (3, 523), (4, 401), (5, 504), (6, 791), (7, 78), (8, 142), (9, 131), (10, 235), (11, 120), (12, 150), (13, 49), (14, 300), (15, 82), (16, 30), (17, 69), (18, 43), (19, 37), (20, 119), (21, 84), (22, 32), (23, 20), (24, 73), (25, 15), (26, 90), (27, 17), (28, 27), (29, 35), (30, 1225)] (30 = 30 or more) | max (18300, 48165049)
+au/B quantiles 50/90/99/max: 0.24 2.48 26.08 703.85
+t of the min-au witness: [(1, 5868), (3, 649), (5, 242), (7, 116), (9, 85), (11, 52), (13, 42), (15, 19), (17, 27), (19, 18)] | t=1 share 0.814
+success vertices at first depth: mean 12.43, with II 7.61, with I 8.84 | layer size mean 448.1
+Type I min au quantiles 10/50/90:  1514 33512 472360
+Type II min au quantiles 10/50/90: 1 6 60
+  third 0 p<=14098681 min au <= B: 0.7765
+  third 1 p<=31177969 min au <= B: 0.8140
+  third 2 p<=49970449 min au <= B: 0.8256

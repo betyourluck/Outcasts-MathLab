@@ -1,0 +1,23 @@
+OK   p=2521 hard prime, ceil(log2 p)=12
+OK   p=2521 Type II min budget = 14 | (14, 7, 2, 2, 23, 23)
+OK   p=2521 Type I  min budget = 58 | (58, 2, 29, 326, 29, 87)
+OK   p=8761 hard prime, ceil(log2 p)=14
+OK   p=8761 Type II min budget = 2 | (2, 1, 2, 16, 71, 71)
+OK   p=8761 Type I  min budget = 38 | (38, 1, 38, 301, 83, 2075)
+OK   p=9601 hard prime, ceil(log2 p)=14
+OK   p=9601 Type II min budget = 2 | (2, 2, 1, 14, 29, 87)
+OK   p=9601 Type I  min budget = 37 | (37, 1, 37, 1265, 173, 519)
+OK   p=21121 hard prime, ceil(log2 p)=15
+OK   p=21121 Type II min budget = 1 | (1, 1, 1, 15, 359, 359)
+OK   p=21121 Type I  min budget = 101 | (101, 1, 101, 178, 8783, 8783)
+OK   p=31249 hard prime, ceil(log2 p)=15
+OK   p=31249 Type II min budget = 3 | (3, 3, 1, 2, 151, 1359)
+OK   p=31249 Type I  min budget = 92 | (92, 1, 92, 2689, 1019, 1019)
+OK   A: B c = p a v + a^2 >= p+1 for all Type I mirror witnesses with au <= 110 (5 primes) | 91
+OK   B: within log budget, neither type reaches a source only for 2521
+     2521, au <= 58: Type II [(14, 7, 2, 111, 23, 23)] | Type I [(58, 2, 29, 73111, 87, 29)]
+OK   C: 2521, au <= 58: exactly (7,2) s=111 c=23 [II] and (2,29) s=73111 c=87 [I]
+OK   C: 2521 Type II witness gives 4/p = 1/x+1/y+1/z | (636, Fraction(70588, 1), Fraction(5611746, 1))
+OK   C: 2521 Type I witness gives 4/p = 1/x+1/y+1/z | (652, Fraction(18908, 1), Fraction(23833534, 1))
+
+OK 20 / DIFF 0

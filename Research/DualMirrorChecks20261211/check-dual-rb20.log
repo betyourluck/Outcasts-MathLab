@@ -1,0 +1,45 @@
+20 primes
+p=2521 ell=11 B=12 depth=1 layer=12 success vertices=1 (II at 0, I at 1)
+    min au overall: au=58 type I q=29 t=1 d=1304 (a,u,k)=(2,29,326) | min au Type II: None | min au Type I: 58
+p=429529 ell=17 B=19 depth=1 layer=70 success vertices=6 (II at 3, I at 4)
+    min au overall: au=150 type II q=239 t=1 d=108 (a,u,k)=(25,6,3) | min au Type II: 150 | min au Type I: 14836
+p=662281 ell=17 B=20 depth=1 layer=91 success vertices=5 (II at 3, I at 3)
+    min au overall: au=70 type II q=59 t=1 d=69825 (a,u,k)=(2,35,57) | min au Type II: 70 | min au Type I: 11933
+p=2210209 ell=17 B=22 depth=1 layer=146 success vertices=5 (II at 3, I at 4)
+    min au overall: au=150 type II q=191 t=1 d=135000 (a,u,k)=(2,75,24) | min au Type II: 150 | min au Type I: 134708
+p=3689281 ell=11 B=22 depth=1 layer=284 success vertices=7 (II at 5, I at 5)
+    min au overall: au=104 type II q=19 t=1 d=467 (a,u,k)=(104,1,467) | min au Type II: 104 | min au Type I: 189194
+p=4269721 ell=19 B=23 depth=1 layer=281 success vertices=7 (II at 4, I at 4)
+    min au overall: au=35 type II q=31 t=3 d=153125 (a,u,k)=(1,35,125) | min au Type II: 35 | min au Type I: 2982
+p=6285241 ell=11 B=23 depth=1 layer=491 success vertices=6 (II at 2, I at 4)
+    min au overall: au=155 type I q=613 t=21 d=2217575 (a,u,k)=(5,31,88703) | min au Type II: 1790 | min au Type I: 155
+p=6800641 ell=17 B=23 depth=1 layer=249 success vertices=8 (II at 4, I at 7)
+    min au overall: au=29 type II q=439 t=1 d=120263 (a,u,k)=(1,29,143) | min au Type II: 29 | min au Type I: 10370
+p=8510401 ell=17 B=24 depth=1 layer=266 success vertices=12 (II at 5, I at 10)
+    min au overall: au=308 type II q=79 t=1 d=183920 (a,u,k)=(7,44,95) | min au Type II: 308 | min au Type I: 6578
+p=10686601 ell=11 B=24 depth=1 layer=463 success vertices=12 (II at 7, I at 10)
+    min au overall: au=390 type II q=439 t=1 d=67600 (a,u,k)=(6,65,16) | min au Type II: 390 | min au Type I: 245669
+p=16223089 ell=17 B=24 depth=1 layer=381 success vertices=6 (II at 5, I at 4)
+    min au overall: au=111 type II q=2437 t=1 d=5 (a,u,k)=(111,1,5) | min au Type II: 111 | min au Type I: 44380
+p=21653641 ell=17 B=25 depth=1 layer=401 success vertices=11 (II at 8, I at 8)
+    min au overall: au=341 type II q=1223 t=1 d=2093058 (a,u,k)=(1,341,18) | min au Type II: 341 | min au Type I: 191396
+p=21896449 ell=17 B=25 depth=1 layer=436 success vertices=11 (II at 4, I at 8)
+    min au overall: au=28 type II q=709 t=1 d=4508 (a,u,k)=(4,7,92) | min au Type II: 28 | min au Type I: 4706
+p=22518409 ell=17 B=25 depth=1 layer=414 success vertices=16 (II at 7, I at 12)
+    min au overall: au=72 type II q=59 t=1 d=109431 (a,u,k)=(8,9,1351) | min au Type II: 72 | min au Type I: 1308
+p=22693969 ell=17 B=25 depth=1 layer=404 success vertices=12 (II at 7, I at 9)
+    min au overall: au=61 type II q=53 t=3 d=65 (a,u,k)=(61,1,65) | min au Type II: 61 | min au Type I: 71829
+p=24364201 ell=17 B=25 depth=1 layer=417 success vertices=10 (II at 4, I at 9)
+    min au overall: au=156 type II q=31 t=3 d=2240 (a,u,k)=(39,4,140) | min au Type II: 156 | min au Type I: 2957
+p=25947601 ell=31 B=25 depth=1 layer=543 success vertices=14 (II at 10, I at 9)
+    min au overall: au=259 type II q=167 t=5 d=6 (a,u,k)=(259,1,6) | min au Type II: 259 | min au Type I: 50104
+p=28945921 ell=19 B=25 depth=1 layer=732 success vertices=12 (II at 3, I at 10)
+    min au overall: au=155 type II q=3119 t=1 d=14415 (a,u,k)=(5,31,15) | min au Type II: 155 | min au Type I: 9819
+p=32170009 ell=29 B=25 depth=1 layer=378 success vertices=10 (II at 7, I at 9)
+    min au overall: au=55 type II q=239 t=3 d=1700 (a,u,k)=(11,5,68) | min au Type II: 55 | min au Type I: 2265758
+p=45862441 ell=17 B=26 depth=1 layer=590 success vertices=12 (II at 8, I at 7)
+    min au overall: au=364 type II q=199 t=9 d=264992 (a,u,k)=(1,364,2) | min au Type II: 364 | min au Type I: 347970
+summary: depth [(1, 20)] | type of min: [('I', 2), ('II', 18)]
+  primes with a Type II success at first depth: 19 | min Type II au / B: [(429529, 150, 19), (662281, 70, 20), (2210209, 150, 22), (3689281, 104, 22), (4269721, 35, 23), (6285241, 1790, 23), (6800641, 29, 23), (8510401, 308, 24), (10686601, 390, 24), (16223089, 111, 24), (21653641, 341, 25), (21896449, 28, 25), (22518409, 72, 25), (22693969, 61, 25), (24364201, 156, 25), (25947601, 259, 25), (28945921, 155, 25), (32170009, 55, 25), (45862441, 364, 26)]
+  primes with only Type I at first depth: [(2521, 58, 12)]
+  any success within budget (must be none): []

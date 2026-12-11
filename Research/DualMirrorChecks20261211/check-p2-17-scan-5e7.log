@@ -1,0 +1,15 @@
+LIMIT 50000000 hard primes 93457
+A. t=1 Type II at some vertex: 93457 / 93457 none: []
+   11c<=p+36 violations (first hit): 0 | 19c<=p+100 violations outside mod 11 in {7,8,10}: 0
+   max c/p of first hit: (0.0324729392173189, 1201, (13, 39))
+   vertex of first hit (top): [(11, 44118), (13, 19829), (23, 8558), (19, 8135), (17, 4662), (31, 2542), (29, 2181), (37, 1038)]
+B. root all-fail both: 7209 | Type II only: 14055
+   ell distribution: [(17, 4575), (11, 729), (19, 722), (13, 683), (29, 267), (41, 106), (37, 44), (23, 30), (31, 24), (43, 23), (53, 3), (47, 2), (67, 1)]
+C. F_loc(T+2) both exceptions: [2521, 8761, 31249]
+   F_loc(T+26) both exceptions: [] / 7209
+   F_loc(T+26) Type II exceptions: [] / 14055
+D. F+ (cap): S7 6491  S19 6948 / 7209
+D. F+ (all): S7 6491  S19 6948 / 7209
+   any vertex of F+ (no cap) with automatic divisor: 7188
+E. thresholds of Lean statement: 2662 / 7209, ell=17: 1780
+E. thresholds of verify script: 2662 / 7209, ell=17: 1780
