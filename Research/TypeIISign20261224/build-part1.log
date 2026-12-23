@@ -1,0 +1,113 @@
+ℹ [1011/1034] Replayed OutcastsMathLab.Research.ESReduction
+info: OutcastsMathLab/Research/ESReduction.lean:222:0: 'OutcastsMathLab.Research.ESReduction.es_iff_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:223:0: 'OutcastsMathLab.Research.ESReduction.es_mul' depends on axioms: [propext]
+info: OutcastsMathLab/Research/ESReduction.lean:224:0: 'OutcastsMathLab.Research.ESReduction.es_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:225:0: 'OutcastsMathLab.Research.ESReduction.es_of_mod_four_eq_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:226:0: 'OutcastsMathLab.Research.ESReduction.es_of_mod_eight_eq_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:227:0: 'OutcastsMathLab.Research.ESReduction.es_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:228:0: 'OutcastsMathLab.Research.ESReduction.hard_of_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:229:0: 'OutcastsMathLab.Research.ESReduction.mod_ne_zero_of_prime' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:230:0: 'OutcastsMathLab.Research.ESReduction.mod8_eq_one' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:231:0: 'OutcastsMathLab.Research.ESReduction.mod3_eq_one' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:232:0: 'OutcastsMathLab.Research.ESReduction.mod5_cases' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:233:0: 'OutcastsMathLab.Research.ESReduction.mod7_cases' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:234:0: 'OutcastsMathLab.Research.ESReduction.dvd_mod3' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:235:0: 'OutcastsMathLab.Research.ESReduction.dvd_mod15_a' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:236:0: 'OutcastsMathLab.Research.ESReduction.dvd_mod15_b' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:237:0: 'OutcastsMathLab.Research.ESReduction.dvd_mod7_a' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:238:0: 'OutcastsMathLab.Research.ESReduction.dvd_mod7_b' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:239:0: 'OutcastsMathLab.Research.ESReduction.dvd_mod7_c' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:240:0: 'OutcastsMathLab.Research.ESReduction.es_of_not_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:241:0: 'OutcastsMathLab.Research.ESReduction.es_all_iff_hard_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:242:0: 'OutcastsMathLab.Research.ESReduction.es_1201' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/ESReduction.lean:243:0: 'OutcastsMathLab.Research.ESReduction.not_es_one' depends on axioms: [propext, Quot.sound]
+ℹ [3763/3766] Built OutcastsMathLab.Research.HMirrorLog (91s)
+info: OutcastsMathLab/Research/HMirrorLog.lean:147:0: 'OutcastsMathLab.Research.HMirrorLog.es_of_typeI_LU' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:148:0: 'OutcastsMathLab.Research.HMirrorLog.es_of_TypeI_LU' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:149:0: 'OutcastsMathLab.Research.HMirrorLog.es_of_TypeII_LU' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:150:0: 'OutcastsMathLab.Research.HMirrorLog.H_mirror_LU_of_H_mirror_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:151:0: 'OutcastsMathLab.Research.HMirrorLog.H_mirror_log_of_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:152:0: 'OutcastsMathLab.Research.HMirrorLog.H_mirror_log_of_II' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:153:0: 'OutcastsMathLab.Research.HMirrorLog.es_all_of_H_mirror_LU' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:154:0: 'OutcastsMathLab.Research.HMirrorLog.es_all_of_H_mirror_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:155:0: 'OutcastsMathLab.Research.HMirrorLog.es_all_of_H_mirror_log_I' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:156:0: 'OutcastsMathLab.Research.HMirrorLog.es_all_of_H_mirror_log_II' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:157:0: 'OutcastsMathLab.Research.HMirrorLog.typeII_3361' depends on axioms: [propext]
+info: OutcastsMathLab/Research/HMirrorLog.lean:158:0: 'OutcastsMathLab.Research.HMirrorLog.typeI_3361' depends on axioms: [propext]
+info: OutcastsMathLab/Research/HMirrorLog.lean:159:0: 'OutcastsMathLab.Research.HMirrorLog.clog_3361' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:160:0: 'OutcastsMathLab.Research.HMirrorLog.budget_3361' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/HMirrorLog.lean:161:0: 'OutcastsMathLab.Research.HMirrorLog.es_3361' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3764/3766] Built OutcastsMathLab.Research.TypeIIFrontier (91s)
+info: OutcastsMathLab/Research/TypeIIFrontier.lean:139:0: 'OutcastsMathLab.Research.TypeIIFrontier.es_of_two_divisors' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIFrontier.lean:140:0: 'OutcastsMathLab.Research.TypeIIFrontier.es_of_residue_dvd' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIFrontier.lean:141:0: 'OutcastsMathLab.Research.TypeIIFrontier.residue_family_bound' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIFrontier.lean:142:0: 'OutcastsMathLab.Research.TypeIIFrontier.residue_eq' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIFrontier.lean:143:0: 'OutcastsMathLab.Research.TypeIIFrontier.residue_check_2521' depends on axioms: [propext]
+info: OutcastsMathLab/Research/TypeIIFrontier.lean:144:0: 'OutcastsMathLab.Research.TypeIIFrontier.no_residue_2521' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIFrontier.lean:145:0: 'OutcastsMathLab.Research.TypeIIFrontier.es_all_of_TypeIITarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/TypeIIFrontier.lean:146:0: 'OutcastsMathLab.Research.TypeIIFrontier.residue_target_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3765/3766] Built OutcastsMathLab.Research.TypeIIEquiv (9.6s)
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:152:0: 'OutcastsMathLab.Research.TypeIIEquiv.sq_witness_of_two_divisors' depends on axioms: [propext]
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:153:0: 'OutcastsMathLab.Research.TypeIIEquiv.two_divisors_of_sq_witness' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:154:0: 'OutcastsMathLab.Research.TypeIIEquiv.coprime_of_prime' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:155:0: 'OutcastsMathLab.Research.TypeIIEquiv.sq_iff_two_divisors' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:156:0: 'OutcastsMathLab.Research.TypeIIEquiv.two_mul_lt_of_two_divisors' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:157:0: 'OutcastsMathLab.Research.TypeIIEquiv.not_dvd_of_two_divisors' depends on axioms: [propext, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:158:0: 'OutcastsMathLab.Research.TypeIIEquiv.coprime_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:159:0: 'OutcastsMathLab.Research.TypeIIEquiv.odd_of_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:160:0: 'OutcastsMathLab.Research.TypeIIEquiv.typeIITarget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OutcastsMathLab/Research/TypeIIEquiv.lean:161:0: 'OutcastsMathLab.Research.TypeIIEquiv.es_all_of_TypeIIGeneralTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3766/3766] Built OutcastsMathLab.Research.JacobiObstruction (195s)
+info: OutcastsMathLab/Research/JacobiObstruction.lean:248:0: 'OutcastsMathLab.Research.JacobiObstruction.jacobi_eq_one_of_dvd_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:249:0: 'OutcastsMathLab.Research.JacobiObstruction.witness_jacobi_eq_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:250:0: 'OutcastsMathLab.Research.JacobiObstruction.no_witness_of_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:251:0: 'OutcastsMathLab.Research.JacobiObstruction.no_witness_of_mod_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:252:0: 'OutcastsMathLab.Research.JacobiObstruction.finite_witnesses_miss_infinitely_many_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:253:0: 'OutcastsMathLab.Research.JacobiObstruction.witness_409' depends on axioms: [propext]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:254:0: 'OutcastsMathLab.Research.JacobiObstruction.exists_prime_dvd_jacobiSym_eq_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:255:0: 'OutcastsMathLab.Research.JacobiObstruction.witness_has_nonresidue_prime_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:256:0: 'OutcastsMathLab.Research.JacobiObstruction.no_smooth_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:257:0: 'OutcastsMathLab.Research.JacobiObstruction.witness_prime_factor_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:258:0: 'OutcastsMathLab.Research.JacobiObstruction.witness_eleven_nonresidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OutcastsMathLab/Research/JacobiObstruction.lean:259:0: 'OutcastsMathLab.Research.JacobiObstruction.witness_1009_eleven' depends on axioms: [propext]
+Build completed successfully (3766 jobs).
+
+real	5m12.501s
+user	0m0.031s
+sys	0m0.000s
