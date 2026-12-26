@@ -4,6 +4,10 @@ import OutcastsMathLab.Research.ESWitnessTarget
 import OutcastsMathLab.Research.ESSmallShifts
 import OutcastsMathLab.Research.TypeIIFrontier
 import OutcastsMathLab.Research.JacobiObstruction
+import OutcastsMathLab.Research.PsiObstruction
+import OutcastsMathLab.Research.InvolutionBound
+import OutcastsMathLab.Research.DeterministicFailure
+import OutcastsMathLab.Research.HardPrimes20261005
 import OutcastsMathLab.Research.HMirrorLog
 import OutcastsMathLab.Research.TypeIIEquiv
 import OutcastsMathLab.Research.SignLemma
