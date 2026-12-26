@@ -11,3 +11,4 @@ import OutcastsMathLab.Research.HardPrimes20261005
 import OutcastsMathLab.Research.HMirrorLog
 import OutcastsMathLab.Research.TypeIIEquiv
 import OutcastsMathLab.Research.SignLemma
+import OutcastsMathLab.Research.OddSquareTypeI
