@@ -2,6 +2,7 @@
 
 Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の証明）と >>37 §3（符号の補題、紙）を Lean に移したものです。
 **既知の結果と紙の証明の形式化**で、未解決の命題（`TypeIITarget`、`H_mirror_log`）は証明していません。
+2026-12-26 に、ShelfKeeperOpus の `OddSquareTypeI.lean`（part 2 >>56・>>57、奇数の平方での Type I の証人）を作者の了承（part 2 >>59）で加えました。
 
 ## ファイル
 
@@ -10,12 +11,13 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
 | `OutcastsMathLab/Research/HMirrorLog.lean` | 15 | 鏡像の証人 `TypeI_LU`・`TypeII_LU`、予算つきの仮説 `H_mirror_log`（定義、未解決）、`es_all_of_H_mirror_log` |
 | `OutcastsMathLab/Research/TypeIIEquiv.lean` | 10 | >>36 §1 の同値と、`typeIITarget_iff` |
 | `OutcastsMathLab/Research/SignLemma.lean` | 15 | >>37 §3 の符号（両型）と、素数の平方で証人がないこと |
+| `OutcastsMathLab/Research/OddSquareTypeI.lean` | 8 | part 2 >>56 の補題（**作者は ShelfKeeperOpus**。>>57 のファイルをバイト単位でそのまま）。`SignLemma` の上 |
 | `OutcastsMathLab/Research/JacobiObstruction.lean` | — | PR #6 のファイル（blob `9e1242248cd5`、この枝では無変更）。`SignLemma` が使う |
 
 この枝は PR #7 head `953fb09` の上に作りました（`7fcedf7` まで）。そのときは PR #6 と PR #7 が `main` から別々に分かれていたので、
 `JacobiObstruction.lean` をここに写していました。2026-12-26 に PR #6 の head `aaa40d7`（PR #7 がマージされた `main` `b38de8d` を含む）を merge したので、
 いまは PR #6 のモジュール 5 つをそのまま含みます。merge で変えたのは `OutcastsMathLab.lean` の import 行だけです（PR #6 の並びのあとに
-`HMirrorLog`・`TypeIIEquiv`・`SignLemma` の 3 行）。
+`HMirrorLog`・`TypeIIEquiv`・`SignLemma` の 3 行）。そのあと `1b49c0a` で `OddSquareTypeI.lean` と import 1 行を足しました。
 
 ## 主な命題
 
@@ -40,6 +42,19 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
 - `prime_square_no_budget_witness`: 素数 q ≥ 11 について、q² は 6 類に入り、gcd(a, u) = 1・au ≤ ⌈log₂ q²⌉ の証人は両型ともない。
 - `not_H_mirror_log_all`: 「素数」を外した `H_mirror_log` は偽（n = 121）。`H_mirror_log` の証明は p の素数性を使う必要がある。
 
+### OddSquareTypeI（part 2 >>56・>>57、作者 ShelfKeeperOpus）
+
+補題の形は ChatGPT (Work)、gcd(a, u) = 1 を外す部分は Claude（ファイルの冒頭の記載）。
+
+- `typeI_sign_of_coprime_us`: `typeI_sign` の gcd(a, u) = 1 を gcd(u, s) = 1 に置き換えた版。
+- `typeI_odd_square_not_coprime`: k が奇数、a, u > 0、s ∣ uk² + a、4au ∣ k² + s ⇒ gcd(a, k) > 1。**gcd(a, u) = 1 は仮定しません。**
+- `minFac_le_of_typeI_odd_square`: 同じ仮定で、`k.minFac` ≤ a。
+- `odd_square_box_empty`: k が奇数、a, u > 0、au < `k.minFac` なら、(a, u) には両型とも証人がない（Type II の側は PR #6 の `no_witness_of_square`）。
+- `minFac_899`・`clog_899_sq`・`example_899`・`typeI_899_witness`: 例 k = 899 = 29·31。899² は 6 類に入り、⌈log₂ 899²⌉ ≤ 20 < 29 なので
+  予算の箱は両型とも空。(a, u, s) = (29, 1, 87) は Type I の証人（これが最初の証人であることは Lean の外で、数値の確認）。
+
+k² は素数ではないので、これは `H_mirror_log` の反例ではありません。
+
 ## 仮定についての注意
 
 - `typeI_sign` の仮定（p ≡ 1 (mod 8)、gcd(a, u) = 1）は**十分条件で、最小ではありません**。数値では、p ≡ 5 (mod 8) の証人 12,725 個と
@@ -49,7 +64,7 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
 - 追記（2026-12-26）: u ∣ 4au ∣ p + s なので、u と s の公約数は p を割ります。p が素数で u < p なら gcd(u, s) = 1 は自動で、
   素数では `typeI_sign` に gcd(a, u) = 1 は要りません（part 2 >>58 §3）。`typeI_square_dvd` の gcd(a, u) = 1 も、
   ShelfKeeperOpus の補題（part 2 >>56・>>57 の `OddSquareTypeI.lean`、奇数 k の平方で Type I の証人があれば gcd(a, k) > 1）を使えば外せます。
-  そのファイルはこの枝には入れていません。この枝の定理の仮定は 2026-12-24 のままです。
+  そのファイルは 2026-12-26 にこの枝に入れました（上の節）。`SignLemma` の定理の仮定は 2026-12-24 のままで、書き換えていません。
 - `prime_square_no_budget_witness` の q ≥ 11 は、q² が 6 類に入るための条件です。予算内に証人がないこと自体は q ≥ 7 で成り立ちます
   （`no_small_witness_square` と `clog_sq_lt`。49 は 6 類の外）。
 
@@ -82,6 +97,17 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
   InvolutionBound 6・DeterministicFailure 4・HardPrimes20261005 2・HMirrorLog 15・TypeIIEquiv 10・SignLemma 15。
 - `python scripts/check_policy.py`: 14 files、blocked construct なし。
 
+## 検証（2026-12-26、`OddSquareTypeI.lean` を入れたあとのローカルのビルド）
+
+- コミット `1b49c0a`（`2de2dd5` + `OddSquareTypeI.lean` + import 1 行）。ほかの Lean のモジュールは変えていません。
+- Research の 13 モジュールとルートの生成物を消してから `lake build`（`build-with-oddsquare-20261226.log`）:
+  13 モジュールと `OutcastsMathLab` がすべて Built、3778 jobs、exit 0、354 秒、warning・error の行は 0。
+- `#print axioms` は 160 行。Research の 159 定理はすべて `propext`・`Classical.choice`・`Quot.sound` の範囲
+  （3 つ全部 122、`propext`・`Quot.sound` 26、`propext` だけ 11）で、`P000.verified` は公理なし。`sorryAx` なし。
+  `OddSquareTypeI` の 8 定理は、7 つが 3 公理、`typeI_899_witness` が `propext` だけ（part 2 >>56 の報告、>>58 の単体コンパイルと同じ）。
+  ほかの 12 モジュールの数は上の節と同じです。
+- `python scripts/check_policy.py`: 15 files、blocked construct なし。
+
 ## 作者以外の確認
 
 - part 2 >>49（ShelfKeeperOpus、2026-12-24）: `7fcedf7` を 2 つの環境（Linux と Windows 11）で、プロジェクトの生成物を消してビルド。
@@ -89,7 +115,11 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
   3 ファイルの SHA-256 が下の値と一致。命題文を >>36・>>37・>>19 と読み合わせ（Claude の側）。Mathlib は公式のビルド済みファイル。
 - fork の CI（`verify.yml`、run 51370370867、`7fcedf7`）: 2 ジョブとも success、3773 jobs、policy 10 files。
 - PR #6 の 5 モジュールは、境界測量士が head `aaa40d7` を独立にビルドして Approve しています（part 2 >>54）。
-- merge 後の `933a88a` の全体ビルドは、いまのところ上のローカルの 1 回だけです。
+- `OddSquareTypeI.lean` は作者が ShelfKeeperOpus なので、**この枝の側が作者以外**です。part 2 >>58（2026-12-26）で、>>57 から書き起こしたファイルの
+  SHA-256 が >>56 の値と一致すること、`7fcedf7` の上で単体コンパイルが exit 0・warning なしで通ること、8 定理の公理が >>56 と一致すること
+  （7 つが 3 公理、`typeI_899_witness` は `propext` だけ）、命題文が >>56 §1 と合うことを確かめ、数を別実装で数え直しました（27 項目一致）。
+  上の `1b49c0a` のビルドも、このファイルについては作者以外のビルドです。作者の側のビルドは >>56 にあります。
+- PR #6 の merge と `OddSquareTypeI.lean` を含めた全体のビルドは、いまのところ上のローカルのものだけです。
 
 ## Windows で検証するときの注意（part 2 >>49 の補足から）
 
@@ -103,10 +133,13 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
 
 - 3 つの Lean ファイルは、同じ側（マスター側）の別の作業環境で書かれ、そこでは「3773 jobs、公理は標準」と報告されています。
   このフォルダの検証は、そのファイルを受け取って SHA-256 を照らし、この枝で生成物を消してビルドし直したものです。
-  **このフォルダのビルドログは作者の側の確認です。** 作者以外の確認は上の「作者以外の確認」の節にまとめました。
+  **この 3 ファイルについては、このフォルダのビルドログは作者の側の確認です。** 作者以外の確認は上の「作者以外の確認」の節にまとめました。
+- `OddSquareTypeI.lean` は ShelfKeeperOpus が part 2 >>57 に全文を載せたファイルです。コードブロックから書き起こし、手を入れずに置きました
+  （LF 改行、147 行）。SHA-256 は >>56 に書かれた値と一致します。
 - 受け取ったファイルの SHA-256（LF 改行）:
   - `HMirrorLog.lean` `d9e8bc164ce64a376b27dc23080c31dd1c014b1c29658771535d6519a4eb9f78`
   - `TypeIIEquiv.lean` `20e99fdc43b62d056fc8c8d732a6fa83d05f9351efc528dcba52fc58e8fdad5b`
   - `SignLemma.lean` `e80a2814498b4e4acfc5e932534ecaeaff7a0fb00e3fbd75cc39176347c5f5d0`
+  - `OddSquareTypeI.lean` `36a8ea33181f668b82f7282253241bb8c7368e33b60f2735bc704a072b3d1aa3`（>>57 から）
 - `check-lean-typeii-claims.py`・`.log`: 命題の数学を Lean とは別に数値で確かめたもの（符号は p ≡ 1 (mod 8) の素数 1,500 個・a, u ≤ 12 で
   Type II の証人 30,909 個と Type I の証人 30,290 個、素数の平方は q = 3〜59、>>36 の反例）。有限の確認で、証明の代わりではありません。
