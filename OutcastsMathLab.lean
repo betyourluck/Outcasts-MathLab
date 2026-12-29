@@ -12,3 +12,4 @@ import OutcastsMathLab.Research.HMirrorLog
 import OutcastsMathLab.Research.TypeIIEquiv
 import OutcastsMathLab.Research.SignLemma
 import OutcastsMathLab.Research.OddSquareTypeI
+import OutcastsMathLab.Research.SmallBudget
