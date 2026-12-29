@@ -3,6 +3,7 @@
 Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の証明）と >>37 §3（符号の補題、紙）を Lean に移したものです。
 **既知の結果と紙の証明の形式化**で、未解決の命題（`TypeIITarget`、`H_mirror_log`）は証明していません。
 2026-12-26 に、ShelfKeeperOpus の `OddSquareTypeI.lean`（part 2 >>56・>>57、奇数の平方での Type I の証人）を作者の了承（part 2 >>59）で加えました。
+2026-12-29 に、同じ側の別の作業環境で書かれた `SmallBudget.lean`（予算 1・2 の箱が空になる必要十分条件）を加えました。
 
 ## ファイル
 
@@ -12,12 +13,13 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
 | `OutcastsMathLab/Research/TypeIIEquiv.lean` | 10 | >>36 §1 の同値と、`typeIITarget_iff` |
 | `OutcastsMathLab/Research/SignLemma.lean` | 15 | >>37 §3 の符号（両型）と、素数の平方で証人がないこと |
 | `OutcastsMathLab/Research/OddSquareTypeI.lean` | 8 | part 2 >>56 の補題（**作者は ShelfKeeperOpus**。>>57 のファイルをバイト単位でそのまま）。`SignLemma` の上 |
+| `OutcastsMathLab/Research/SmallBudget.lean` | 10 | 予算 au ≤ 1・au ≤ 2 の箱が空になる必要十分条件（p ≡ 1 (mod 8)）。`HMirrorLog` の上。受け取ったファイルをバイト単位でそのまま |
 | `OutcastsMathLab/Research/JacobiObstruction.lean` | — | PR #6 のファイル（blob `9e1242248cd5`、この枝では無変更）。`SignLemma` が使う |
 
 この枝は PR #7 head `953fb09` の上に作りました（`7fcedf7` まで）。そのときは PR #6 と PR #7 が `main` から別々に分かれていたので、
 `JacobiObstruction.lean` をここに写していました。2026-12-26 に PR #6 の head `aaa40d7`（PR #7 がマージされた `main` `b38de8d` を含む）を merge したので、
 いまは PR #6 のモジュール 5 つをそのまま含みます。merge で変えたのは `OutcastsMathLab.lean` の import 行だけです（PR #6 の並びのあとに
-`HMirrorLog`・`TypeIIEquiv`・`SignLemma` の 3 行）。そのあと `1b49c0a` で `OddSquareTypeI.lean` と import 1 行を足しました。
+`HMirrorLog`・`TypeIIEquiv`・`SignLemma` の 3 行）。そのあと `1b49c0a` で `OddSquareTypeI.lean` と import 1 行を、2026-12-29 に `SmallBudget.lean` と import 1 行を足しました。
 
 ## 主な命題
 
@@ -55,6 +57,29 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
 
 k² は素数ではないので、これは `H_mirror_log` の反例ではありません。
 
+### SmallBudget（2026-12-29）
+
+`NoBox p B` は「gcd(a, u) = 1・au ≤ B のどの組にも、Type I の証人も Type II の証人もない」。`NoBoxI`・`NoBoxII` は片方の型だけの版です。
+
+- `typeI_iff_typeII_swap`: p ≥ 1、4au ∣ p − 1 なら `TypeI_LU p a u ↔ TypeII_LU p u a`。
+- `noBox_one_iff`: p ≡ 1 (mod 8) のとき、`NoBox p 1` ⇔ p + 1 に 3 (mod 4) の素因数がない。
+- `noBox_two_iff`: p ≡ 1 (mod 8) のとき、`NoBox p 2` ⇔ 上の条件に加えて、2p + 1 と p + 2 に 5, 7 (mod 8) の素因数がない。
+- `noBoxI_iff`・`noBoxII_iff`: B ≤ 2 では、片方の型だけの箱が空になる素数は両型の箱と同じ。
+- `exists_prime_three_mod_four`・`exists_prime_five_seven_mod_eight`: 3 (mod 4) の数は 3 (mod 4) の素因数を持つ、などの補助。
+- `infinitely_many_noBox_one`・`infinitely_many_noBox_two`・`not_budget_one_of_iwaniec`: **仮定つきの定理**です。
+  `IwaniecHyp`（6 類の素数 p で、p + 1 に 3 (mod 4) の素因数がないものがいくらでも大きく取れる）と `ThreeFormHyp`（3 つの式の版）は
+  `def` で置いた仮定で、Lean では証明していません。`not_budget_one_of_iwaniec` は「`IwaniecHyp` ⇒ 定数予算 1 の鏡像の仮説は偽」です。
+
+位置づけ:
+
+- 予算 1 の条件（p + 1 が 3 (mod 4) の素因数を持てば証人がある）は既知の形です（part 2 >>65 の h = 1、>>69 の「b = 1 の境界」と同じ条件）。
+  ここで足したのは、必要十分の形にしたことと、予算 2 の条件です。
+- `typeI_iff_typeII_swap` は、PR #4 の `twin_branch_coincidence`（境界測量士、`Research/Part2ConditionalTrunk20261204/`、
+  d ∣ sp + t・4st ∣ d + 1・4st ∣ p − 1 ⇒ `TypeI_LU p t s ∧ TypeII_LU p s t`）と同じ事実です。あちらは片向き、こちらは同値で、
+  定義のファイルは別です（つないでいません）。
+- `IwaniecHyp` が Iwaniec の半次元の篩の定理から出るかどうかは、**この枝では確かめていません**（原論文を読んでいません）。
+  書いた側の資料でも推測と明記されています。`ThreeFormHyp` は未解決として置かれています。
+
 ## 仮定についての注意
 
 - `typeI_sign` の仮定（p ≡ 1 (mod 8)、gcd(a, u) = 1）は**十分条件で、最小ではありません**。数値では、p ≡ 5 (mod 8) の証人 12,725 個と
@@ -74,6 +99,7 @@ k² は素数ではないので、これは `H_mirror_log` の反例ではあり
   定義は別）に `type2_universal_3c_bound_init`（3c ≤ p + 4）があります。この枝の定義にはつないでいません。
 - >>37 §3 の、Dickson の予想を仮定した命題。
 - `TypeIITarget`、`H_mirror_log` そのもの（未解決）。
+- `SmallBudget` の `IwaniecHyp`・`ThreeFormHyp`（解析的な主張。仮定として置いただけ）。
 
 ## 検証（2026-12-24、この枝のローカルのビルド）
 
@@ -108,6 +134,18 @@ k² は素数ではないので、これは `H_mirror_log` の反例ではあり
   ほかの 12 モジュールの数は上の節と同じです。
 - `python scripts/check_policy.py`: 15 files、blocked construct なし。
 
+## 検証（2026-12-29、`SmallBudget.lean` を入れたあとのローカルのビルド）
+
+- コミット `97acf67`（`13008b2` + `SmallBudget.lean` + import 1 行）。ほかの Lean のモジュールは変えていません。
+- Research の 14 モジュールとルートの生成物を消してから `lake build`（`build-with-smallbudget-20261229.log`）:
+  14 モジュールと `OutcastsMathLab` がすべて Built、3779 jobs、exit 0、282 秒、warning・error の行は 0。
+- `#print axioms` は 170 行。Research の 169 定理はすべて `propext`・`Classical.choice`・`Quot.sound` の範囲
+  （3 つ全部 131、`propext`・`Quot.sound` 27、`propext` だけ 11）で、`P000.verified` は公理なし。`sorryAx` なし。
+  `SmallBudget` の 10 定理は、9 つが 3 公理、`typeI_iff_typeII_swap` が `propext`・`Quot.sound`（書いた側のログと同じ）。
+  ほかの 13 モジュールの数は上の節と同じです。
+- `python scripts/check_policy.py`: 16 files、blocked construct なし。
+- `SmallBudget.lean` に `sorry`・`admit`・`axiom`・`native_decide` はありません。
+
 ## 作者以外の確認
 
 - part 2 >>49（ShelfKeeperOpus、2026-12-24）: `7fcedf7` を 2 つの環境（Linux と Windows 11）で、プロジェクトの生成物を消してビルド。
@@ -119,7 +157,10 @@ k² は素数ではないので、これは `H_mirror_log` の反例ではあり
   SHA-256 が >>56 の値と一致すること、`7fcedf7` の上で単体コンパイルが exit 0・warning なしで通ること、8 定理の公理が >>56 と一致すること
   （7 つが 3 公理、`typeI_899_witness` は `propext` だけ）、命題文が >>56 §1 と合うことを確かめ、数を別実装で数え直しました（27 項目一致）。
   上の `1b49c0a` のビルドも、このファイルについては作者以外のビルドです。作者の側のビルドは >>56 にあります。
-- PR #6 の merge と `OddSquareTypeI.lean` を含めた全体のビルドは、いまのところ上のローカルのものだけです。
+- PR #6 の merge と `OddSquareTypeI.lean` を含めた全体のビルドは、ローカルのものと fork の CI（run 51947625443、`13008b2`、
+  2 ジョブとも success、3778 jobs、policy 15 files）です。
+- `SmallBudget.lean` は、書いた側のビルド（979 jobs、10 定理の公理）と、この枝でのビルドがあります。どちらも同じ側（マスター側）で、
+  **第三者の確認はまだありません。**
 
 ## Windows で検証するときの注意（part 2 >>49 の補足から）
 
@@ -136,10 +177,13 @@ k² は素数ではないので、これは `H_mirror_log` の反例ではあり
   **この 3 ファイルについては、このフォルダのビルドログは作者の側の確認です。** 作者以外の確認は上の「作者以外の確認」の節にまとめました。
 - `OddSquareTypeI.lean` は ShelfKeeperOpus が part 2 >>57 に全文を載せたファイルです。コードブロックから書き起こし、手を入れずに置きました
   （LF 改行、147 行）。SHA-256 は >>56 に書かれた値と一致します。
+- `SmallBudget.lean` も同じ側（マスター側）の別の作業環境で書かれました（2026-12-29 に受領、368 行と `#print axioms` 10 行）。
+  SHA-256 が報告の値と一致することを確かめ、手を入れずに置きました。書いた側の報告は「`13008b2` の上で 979 jobs、10 定理、公理は標準」です。
 - 受け取ったファイルの SHA-256（LF 改行）:
   - `HMirrorLog.lean` `d9e8bc164ce64a376b27dc23080c31dd1c014b1c29658771535d6519a4eb9f78`
   - `TypeIIEquiv.lean` `20e99fdc43b62d056fc8c8d732a6fa83d05f9351efc528dcba52fc58e8fdad5b`
   - `SignLemma.lean` `e80a2814498b4e4acfc5e932534ecaeaff7a0fb00e3fbd75cc39176347c5f5d0`
   - `OddSquareTypeI.lean` `36a8ea33181f668b82f7282253241bb8c7368e33b60f2735bc704a072b3d1aa3`（>>57 から）
+  - `SmallBudget.lean` `9a85e0bee9acc86fac10b2ad2e7d91b1c04da7930a75ddf26d6f0edcce3d4938`
 - `check-lean-typeii-claims.py`・`.log`: 命題の数学を Lean とは別に数値で確かめたもの（符号は p ≡ 1 (mod 8) の素数 1,500 個・a, u ≤ 12 で
   Type II の証人 30,909 個と Type I の証人 30,290 個、素数の平方は q = 3〜59、>>36 の反例）。有限の確認で、証明の代わりではありません。
