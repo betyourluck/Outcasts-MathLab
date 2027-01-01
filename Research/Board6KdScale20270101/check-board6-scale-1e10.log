@@ -1,0 +1,9 @@
+branch primes in [10^10, 2^34]: 73892 (all enumerated)
+K 10 B 34 range [10^10, 2^34] sample 1500 seed 20270112
+pairs 101 ds 13 factored 151500
+no d>=5 with K_d full: 84 (5.60%)
+no d with all columns full: 5 (0.33%)   of which only d=3 missing... full exists via d=3 only: 110
+actual column empty for every d: 0   no witness at all: 0
+witness count W: median all 35, median among no-K5 29, min all 11, max among no-K5 54
+W quantiles all 10%/25%/50%: 24 29 35 ; no-K5 W list (first 30 sorted): [11, 12, 18, 18, 19, 20, 20, 20, 21, 21, 21, 21, 22, 22, 22, 23, 23, 23, 24, 24, 24, 24, 24, 24, 25, 25, 25, 25, 25, 25]
+no-K5 examples [10004150641, 10017103009, 10080777529, 10110484609, 10288148809]  nohit []

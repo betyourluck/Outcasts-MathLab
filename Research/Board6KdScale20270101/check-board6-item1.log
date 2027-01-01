@@ -1,0 +1,8 @@
+branch primes (n2 > B, p <= 5e7): 2779  max p 49980841
+no d with all columns full: 87
+actual column empty for every d: 9 [44641, 92569, 120121, 878641, 1869169, 3341881, 5098129, 18760681, 35287561]
+  of the no-full primes, actual column filled for some d: 78  least such d: {5: 39, 7: 21, 11: 11, 13: 4, 15: 1, 17: 1, 19: 1}
+  of the no-full primes, no d >= 5 with K_d full: 74
+all branch primes: no d >= 5 with K_d full: 712
+some d with all columns full: 2692  of which d = 3 is full: 2480
+witness counts of the primes with empty actual columns: [(44641, 2), (92569, 4), (120121, 7), (878641, 9), (1869169, 8), (3341881, 8), (5098129, 11), (18760681, 13), (35287561, 10)]

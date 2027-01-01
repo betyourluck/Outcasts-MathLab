@@ -1,0 +1,9 @@
+random candidates tried 52000000
+K 16 B 54 range [10^16, 2^54] sample 1500 seed 20270118
+pairs 173 ds 21 factored 259500
+no d>=5 with K_d full: 1 (0.07%)
+no d with all columns full: 0 (0.00%)   of which only d=3 missing... full exists via d=3 only: 2
+actual column empty for every d: 0   no witness at all: 0
+witness count W: median all 78, median among no-K5 73, min all 29, max among no-K5 73
+W quantiles all 10%/25%/50%: 59 67 78 ; no-K5 W list (first 30 sorted): [73]
+no-K5 examples [10548628669507009]  nohit []
