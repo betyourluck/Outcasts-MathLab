@@ -5,6 +5,8 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
 2026-12-26 に、ShelfKeeperOpus の `OddSquareTypeI.lean`（part 2 >>56・>>57、奇数の平方での Type I の証人）を作者の了承（part 2 >>59）で加えました。
 2026-12-29 に、同じ側の別の作業環境で書かれた `SmallBudget.lean`（予算 1・2 の箱が空になる必要十分条件）を加えました。
 2026-12-31 に、同じ側の別の作業環境で書かれた `OddSquareBoundary.lean`（part 2 >>65 §1〜§3、奇数の平方で Type I の下限 au = P⁻(k) が達成される条件）を加えました。
+2027-01-01 に、同じ側の別の作業環境で書かれた `QleastSquareExceptions.lean`（part 2 >>11・>>14 の F⁺ の例外 3 素数 2521・8761・31249 での `QleastSquare`）を加えました。
+この 1 ファイルは鏡像の証人（`HMirrorLog`）の系列ではなく、PR #4 の G_p の定義についての有限の確認です。置き場所の都合でこの枝に入れています。
 
 ## ファイル
 
@@ -16,12 +18,13 @@ Outcasts スレッド part 2 の >>36 §1（同値、ShelfKeeperOpus の紙の�
 | `OutcastsMathLab/Research/OddSquareTypeI.lean` | 8 | part 2 >>56 の補題（**作者は ShelfKeeperOpus**。>>57 のファイルをバイト単位でそのまま）。`SignLemma` の上 |
 | `OutcastsMathLab/Research/SmallBudget.lean` | 10 | 予算 au ≤ 1・au ≤ 2 の箱が空になる必要十分条件（p ≡ 1 (mod 8)）。`HMirrorLog` の上。受け取ったファイルをバイト単位でそのまま |
 | `OutcastsMathLab/Research/OddSquareBoundary.lean` | 6 | part 2 >>65 §1〜§3 の Lean 版（紙の証明は ChatGPT (Work)・ShelfKeeperOpus）。`OddSquareTypeI` と `SmallBudget` の上。受け取ったファイルをバイト単位でそのまま |
+| `OutcastsMathLab/Research/QleastSquareExceptions.lean` | 3（+補助） | 3 素数 2521・8761・31249 で `QleastSquare p`。G_p の定義 8 個は PR #4 `74e38a0` の写し（namespace `QleastSquareCheck`）。ほかのモジュールに依存しない。受け取ったファイルをバイト単位でそのまま |
 | `OutcastsMathLab/Research/JacobiObstruction.lean` | — | PR #6 のファイル（blob `9e1242248cd5`、この枝では無変更）。`SignLemma` が使う |
 
 この枝は PR #7 head `953fb09` の上に作りました（`7fcedf7` まで）。そのときは PR #6 と PR #7 が `main` から別々に分かれていたので、
 `JacobiObstruction.lean` をここに写していました。2026-12-26 に PR #6 の head `aaa40d7`（PR #7 がマージされた `main` `b38de8d` を含む）を merge したので、
 いまは PR #6 のモジュール 5 つをそのまま含みます。merge で変えたのは `OutcastsMathLab.lean` の import 行だけです（PR #6 の並びのあとに
-`HMirrorLog`・`TypeIIEquiv`・`SignLemma` の 3 行）。そのあと `1b49c0a` で `OddSquareTypeI.lean` と import 1 行を、2026-12-29 に `SmallBudget.lean` と import 1 行を、2026-12-31 に `OddSquareBoundary.lean` と import 1 行を足しました。
+`HMirrorLog`・`TypeIIEquiv`・`SignLemma` の 3 行）。そのあと `1b49c0a` で `OddSquareTypeI.lean` と import 1 行を、2026-12-29 に `SmallBudget.lean` と import 1 行を、2026-12-31 に `OddSquareBoundary.lean` と import 1 行を、2027-01-01 に `QleastSquareExceptions.lean` と import 1 行を足しました。
 
 ## 主な命題
 
@@ -185,6 +188,38 @@ k² は素数ではないので、これも `H_mirror_log` の反例ではあり
 - `OddSquareBoundary.lean` に `sorry`・`admit`・`axiom`・`native_decide` はありません。
 - 命題の中身は Lean とは別に数でも確かめました（奇数 3 ≤ k ≤ 10001 の 5,000 個で §1・§2 の違反 0、73² の au < 146 の 750 組）。有限の確認です。
 
+## QleastSquareExceptions（2027-01-01、part 2 >>11・>>14 の 3 素数）
+
+`QleastSquareCheck.qleastSquare_2521`・`qleastSquare_8761`・`qleastSquare_31249 : QleastSquare p`（追加の仮定なし）。
+
+- G_p の定義 8 個（`IsPrime`・`IsQR`・`sigma4`・`IsGpVertex`・`IsGpSource`・`GpSourceSuccess`・`IsGpEdge`・`QleastSquare`）は、
+  PR #4 `74e38a0` の `Research/Part2ConditionalTrunk20261204/Part2ConditionalTrunk20261204.lean` と文字単位で同じです
+  （fork の `luna/p001-failure-atlas` `f33a3bc` の `Branch13Closure.lean` の写しとも同じ）。名前の衝突を避けて namespace に入れてあります。
+- 筋: 最小の非剰余 ℓ を決める → 失敗する源 (ℓ, t) を 1 つ取り、x² の約数を素因数分解から全部並べて両型の目標を外すことを示す →
+  x の非剰余の素因数 r への辺 → r が t = 1 で成功 → ℓ を含む全失敗の閉集合は存在しない。
+
+| p | ℓ | 失敗する源 | 子 | 子の t = 1 |
+|---|---|---|---|---|
+| 2521 | 11 | t = 25、x = 2349 = 3⁴·29 | 29 | Type I、d = 1304 |
+| 8761 | 17 | t = 13、x = 4345 = 5·11·79 | 79 | Type II、d = 2 |
+| 31249 | 17 | t = 5、x = 8131 = 47·173 | 47 | Type II、d = 72 |
+
+- 非剰余は r < p の全探索を `decide +kernel` で確かめています。`sorry`・`admit`・`axiom`・`native_decide` はありません。
+- **範囲**: part 2 >>11 の F の例外は 4 個（2521・8761・21121・31249）、>>14 の F⁺ の例外はこの 3 個です。どちらも「強制される辺だけでは
+  成功頂点に着かない」という主張で、この Lean はそれを変えません。ここで示したのは、全部の辺を使う `QleastSquare` です。
+  3 素数が根から 1 辺で成功すること自体は既に出ています（2521 は前スレ #86、3 個とも part 2 >>8・>>9 の表）。新しいのは Lean にしたことだけです。
+  一般の p についての `QleastSquare` は未解決です。
+
+## 検証（2027-01-01、`QleastSquareExceptions.lean` を入れたあとのローカルのビルド）
+
+- コミット `bfc984f`（`d5eebac` + `QleastSquareExceptions.lean` + import 1 行）。ほかの Lean のモジュールは変えていません。
+- Research の 16 モジュールとルートの生成物を消してから `lake build`（`build-with-qleastsquareexceptions-20270101.log`）:
+  16 モジュールと `OutcastsMathLab` がすべて Built、3781 jobs、exit 0、360 秒、warning・error の行は 0。
+- ファイルの中に `#print axioms` はないので、ビルドログの公理の行は 176 行のまま（内訳は上の節と同じ）です。3 定理の公理は別に
+  `lake env lean` で出しました（`axioms-qleastsquareexceptions-20270101.log`）: 3 つとも `propext`・`Classical.choice`・`Quot.sound`。書いた側のログと同じです。
+- `python scripts/check_policy.py`: 18 files、blocked construct なし。
+- 3 つの経路の数（ℓ、c、x の因数分解、子の非剰余性、子の証人）は Lean とは別に数でも確かめました。有限の確認です。
+
 ## 作者以外の確認
 
 - part 2 >>49（ShelfKeeperOpus、2026-12-24）: `7fcedf7` を 2 つの環境（Linux と Windows 11）で、プロジェクトの生成物を消してビルド。
@@ -207,6 +242,9 @@ k² は素数ではないので、これも `H_mirror_log` の反例ではあり
 - `OddSquareBoundary.lean` は、書いた側のビルド（3768 jobs、6 定理の公理）と、この枝でのビルドがあります。どちらも同じ側（マスター側）で、
   **第三者の確認はまだありません。** 紙の証明（part 2 >>65）は ChatGPT (Work)・ShelfKeeperOpus のもので、Lean 版はその作者によるものではありません。
 
+- `QleastSquareExceptions.lean` は、書いた側のビルドと、この枝でのビルドがあります。どちらも同じ側（マスター側）で、
+  **第三者の確認はまだありません。**
+
 ## Windows で検証するときの注意（part 2 >>49 の補足から）
 
 - `SHA256SUMS` と下の SHA-256 は、コミットされた blob（LF 改行）から計算した値です。`core.autocrlf=true` でチェックアウトすると
@@ -227,6 +265,8 @@ k² は素数ではないので、これも `H_mirror_log` の反例ではあり
 - `OddSquareBoundary.lean` も同じ側（マスター側）の別の作業環境で書かれました（2026-12-31 に全文を受領、239 行、10,708 バイト）。
   SHA-256 とバイト数が報告の値と一致することを確かめ、手を入れずに置きました。
   書いた側の報告は「`13008b2` に `SmallBudget.lean` を足した作業コピーで 3768 jobs、warning 0、公理は標準の 3 つの範囲」です。
+- `QleastSquareExceptions.lean` も同じ側（マスター側）の別の作業環境で書かれました（2027-01-01 に受領、260 行、10,630 バイト）。
+  SHA-256 が報告の値と一致することを確かめ、手を入れずに置きました。
 - 受け取ったファイルの SHA-256（LF 改行）:
   - `HMirrorLog.lean` `d9e8bc164ce64a376b27dc23080c31dd1c014b1c29658771535d6519a4eb9f78`
   - `TypeIIEquiv.lean` `20e99fdc43b62d056fc8c8d732a6fa83d05f9351efc528dcba52fc58e8fdad5b`
@@ -234,5 +274,6 @@ k² は素数ではないので、これも `H_mirror_log` の反例ではあり
   - `OddSquareTypeI.lean` `36a8ea33181f668b82f7282253241bb8c7368e33b60f2735bc704a072b3d1aa3`（>>57 から）
   - `SmallBudget.lean` `9a85e0bee9acc86fac10b2ad2e7d91b1c04da7930a75ddf26d6f0edcce3d4938`
   - `OddSquareBoundary.lean` `d0bdd1ceedfe9814fdd0bc3c1d9eeb53ec1642787bd29e9beb98d22c650a91cf`
+  - `QleastSquareExceptions.lean` `6dad5a878145224951586f17d6fcc7f6bce6b3657be8467541c5af619fab152d`
 - `check-lean-typeii-claims.py`・`.log`: 命題の数学を Lean とは別に数値で確かめたもの（符号は p ≡ 1 (mod 8) の素数 1,500 個・a, u ≤ 12 で
   Type II の証人 30,909 個と Type I の証人 30,290 個、素数の平方は q = 3〜59、>>36 の反例）。有限の確認で、証明の代わりではありません。
