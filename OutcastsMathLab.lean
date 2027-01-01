@@ -14,3 +14,4 @@ import OutcastsMathLab.Research.SignLemma
 import OutcastsMathLab.Research.OddSquareTypeI
 import OutcastsMathLab.Research.SmallBudget
 import OutcastsMathLab.Research.OddSquareBoundary
+import OutcastsMathLab.Research.QleastSquareExceptions
